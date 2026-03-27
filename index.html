@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Heurystyki Nielsena</title>
+        <meta name="description" content="Strona o analizie heurystycznej, autorze heurystyk i zasadach Nielsena." />
+        <link rel="stylesheet" href="./style.css" />
+    </head>
+
+    <body>
+        <div class="layout">
+            <button class="menu-toggle" id="menuToggle">☰ Menu</button>
+            <aside class="sidebar" id="sidebar">
+                <h1 class="site-title">Heurystyki</h1>
+                <a class="home-btn" href="./index.html">Strona główna</a>
+                <nav class="nav">
+                    <h2 class="nav-title">Zasady</h2>
+                    <ul>
+                        <li><a href="./zasada1.html">1. Visibility of system status</a></li>
+                        <li><a href="./zasada2.html">2. Match Between the System and the Real World</a></li>
+                        <li><a href="./zasada3.html">3. User Control and Freedom</a></li>
+                        <li><a href="./zasada4.html">4. Consistency and Standards</a></li>
+                        <li><a href="./zasada5.html">5. Error prevention</a></li>
+                        <li><a href="./zasada6.html">6. Recognition Rather than Recall</a></li>
+                        <li><a href="./zasada7.html">7. Flexibility and Efficiency of Use</a></li>
+                        <li><a href="./zasada8.html">8. Aesthetic and Minimalist Design</a></li>
+                        <li><a href="./zasada9.html">9. Help Users Recognize, Diagnose, and Recover from Errors</a></li>
+                        <li><a href="./zasada10.html">10. Help and Documentation</a></li>
+                    </ul>
+                </nav>
+                <div class="sidebar-footer">
+                    <small>© 2026 Heurystyki Nielsena</small>
+                </div>
+            </aside>
+            <main class="content" id="home">
+                <section>
+                    <h2>Co to analiza heurystyczna?</h2>
+                    <p>
+                        Analiza heurystyczna to metoda oceny użyteczności (UX), w której eksperci sprawdzają stronę internetową, aplikację lub system pod kątem zgodności z ustalonymi zasadami projektowania (tzw. heurystykami).
+                    </p>
+                    <p>
+                        Nie wymaga badań z użytkownikami — eksperci sami analizują interfejs i wskazują potencjalne problemy.
+                    </p>
+                </section>
+                <section>
+                    <h2>Czemu służy analiza heurystyczna?</h2>
+                    <ol>
+                        <li>Wykrywaniu problemów UX</li>
+                            <details>
+                            <summary>Kliknij aby rozwinąć</summary>
+                            <ul>
+                                <li>nieczytelne przyciski</li>
+                                <li>brak informacji zwrotnej</li>
+                                <li>skomplikowaną nawigację</li>
+                                <li>niezrozumiałe komunikaty</li>
+                            </ul>
+                            </details>
+                        <li>Oszczędności czasu i pieniędzy</li>
+                            <details>
+                            <summary>Kliknij aby rozwinąć</summary>
+                            <ul>
+                                <li>Jest szybsza i tańsza niż pełne badania z użytkownikami.</li>
+                            </ul>
+                            </details>
+                        <li>Poprawie konwersji</li>
+                            <details>
+                            <summary>Kliknij aby rozwinąć</summary>
+                            <p>Lepsza użyteczność = większa szansa, że użytkownik:</p>
+                            <ul>
+                                <li>kupi produkt</li>
+                                <li>zapisze się</li>
+                                <li>zostanie na stronie</li>
+                            </ul>
+                            </details>
+                        <li>Wsparciu procesu projektowego <br> Czesto stosowana:</li>
+                            <details>
+                            <summary>Kliknij aby rozwinąć</summary>
+                            <ul>
+                                <li>przed wdrożeniem produktu</li>
+                                <li>przy redesignie</li>
+                                <li>w trakcie projektowania</li>
+                            </ul>
+                            </details>
+                    </ol>
+                </section>
+                <section>
+                    <h2>Autor zasad heurystycznych</h2>
+                    <p>Zbiór zasad heurystycznych został opracowany przez Jakoba Nielsena, który jest jednym z najbardziej znanych ekspertów w dziedzinie użyteczności i interakcji człowiek-komputer. Jego prace przyczyniły się do rozwoju metod oceny użyteczności i poprawy jakości interfejsów użytkownika. Nielsen współzałożył firmę Nielsen Norman Group i od lat zajmuje się badaniami nad projektowaniem stron internetowych oraz interfejsów cyfrowych. Jego heurystyki do dziś są podstawą analizy użyteczności w projektowaniu produktów cyfrowych.</p>
+                </section>
+                <footer class="page-footer">
+                    <small>© 2026 Heurystyki Nielsena</small>
+                </footer>
+            </main>
+        </div>
+        <script>
+            const menuToggle = document.getElementById("menuToggle");
+            const sidebar = document.getElementById("sidebar");
+
+            if (menuToggle && sidebar) {
+                menuToggle.addEventListener("click", function () {
+                    sidebar.classList.toggle("active");
+
+                    if (sidebar.classList.contains("active")) {
+                        menuToggle.textContent = "✕ Zamknij";
+                    } else {
+                        menuToggle.textContent = "☰ Menu";
+                    }
+                });
+            }
+        </script>
+    </body>
+</html>

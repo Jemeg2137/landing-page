@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Heurystyki Nielsena</title>
+        <meta name="description" content="Strona o analizie heurystycznej, autorze heurystyk i zasadach Nielsena." />
+        <link rel="stylesheet" href="./style.css" />
+    </head>
+
+    <body>
+        <div class="layout">
+            <button class="menu-toggle" id="menuToggle">☰ Menu</button>
+            <aside class="sidebar" id="sidebar">
+                <h1 class="site-title">Heurystyki</h1>
+                <a class="home-btn" href="./index.html">Strona główna</a>
+                <nav class="nav">
+                    <h2 class="nav-title">Zasady</h2>
+                    <ul>
+                        <li><a href="./zasada1.html">1. Visibility of system status</a></li>
+                        <li><a href="./zasada2.html">2. Match Between the System and the Real World</a></li>
+                        <li><a href="./zasada3.html">3. User Control and Freedom</a></li>
+                        <li><a href="./zasada4.html">4. Consistency and Standards</a></li>
+                        <li><a href="./zasada5.html">5. Error prevention</a></li>
+                        <li><a href="./zasada6.html">6. Recognition Rather than Recall</a></li>
+                        <li><a href="./zasada7.html">7. Flexibility and Efficiency of Use</a></li>
+                        <li><a href="./zasada8.html">8. Aesthetic and Minimalist Design</a></li>
+                        <li><a href="./zasada9.html">9. Help Users Recognize, Diagnose, and Recover from Errors</a></li>
+                        <li><a href="./zasada10.html">10. Help and Documentation</a></li>
+                    </ul>
+                </nav>
+                <div class="sidebar-footer">
+                    <small>© 2026 Heurystyki Nielsena</small>
+                </div>
+            </aside>
+            <main class="content" id="home">
+                <h1>8. Aesthetic and Minimalist Design</h1>
+                <div class="toc">
+                    <h3>Spis treści</h3>
+                    <ul>
+                        <li><a href="#en">Oryginalna treść (EN)</a></li>
+                        <li><a href="#pl">Tłumaczenie (PL)</a></li>
+                        <li><a href="#web">Przykład – strona internetowa</a></li>
+                        <li><a href="#mobile">Przykład – aplikacja mobilna</a></li>
+                    </ul>
+                </div>
+                <h2 id="en">Oryginalna treść (EN)</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer at ipsum lorem. Proin posuere ultrices maximus.</p>
+                <h2 id="pl">Tłumaczenie (PL)</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer at ipsum lorem. Proin posuere ultrices maximus.</p>
+                <h3 id="web">Przykład ze strony internetowej</h3>
+                <img class="img" src="./zdjecia/null.png" alt="Miejsce na obrazek" />
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer at ipsum lorem. Proin posuere ultrices maximus.</p>
+                <ul>
+                    <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer at ipsum lorem. Proin posuere ultrices maximus.</li>
+                    <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer at ipsum lorem. Proin posuere ultrices maximus.</li>
+                    <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer at ipsum lorem. Proin posuere ultrices maximus.</li>
+                </ul>
+                <h3 id="mobile">Przykład z aplikacji mobilnej</h3>
+                <img class="img img-mobile" src="./zdjecia/null.jpg" alt="Miejsce na obrazek" />
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer at ipsum lorem. Proin posuere ultrices maximus.</p>
+                <ul>
+                    <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer at ipsum lorem. Proin posuere ultrices maximus.</li>
+                    <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer at ipsum lorem. Proin posuere ultrices maximus.</li>
+                    <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer at ipsum lorem. Proin posuere ultrices maximus.</li>
+                </ul>
+                <footer class="page-footer">
+                    <small>© 2026 Heurystyki Nielsena</small>
+                </footer>
+            </main>
+        </div>
+        <script>
+            const menuToggle = document.getElementById("menuToggle");
+            const sidebar = document.getElementById("sidebar");
+
+            if (menuToggle && sidebar) {
+                menuToggle.addEventListener("click", function () {
+                    sidebar.classList.toggle("active");
+
+                    if (sidebar.classList.contains("active")) {
+                        menuToggle.textContent = "✕ Zamknij";
+                    } else {
+                        menuToggle.textContent = "☰ Menu";
+                    }
+                });
+            }
+        </script>
+    </body>
+</html>
